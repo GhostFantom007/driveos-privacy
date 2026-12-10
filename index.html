@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DriveOS Launcher – Privacy Policy</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;color:#1b1f24}h1{font-size:1.8rem}h2{margin-top:2rem}code{background:#f1f3f5;padding:0 .25em;border-radius:3px}</style>
+</head><body>
+<h1>DriveOS Launcher Privacy Policy</h1>
+<p>Effective date: 10 December 2026</p>
+<p>DriveOS Launcher ("DriveOS", "the app") is an Android home-screen application for compatible automotive head units and Android devices. This policy explains what data the app processes, why it is processed, and the choices available to users.</p>
+<h2>Summary</h2>
+<p>DriveOS does not create user accounts, show advertising, sell personal data, or include a developer-operated analytics or remote crash-reporting service. Most settings, diagnostics, backups, recent destinations, and route data remain on the device. The app is offered as a paid download through Google Play and does not currently process in-app purchases or subscriptions. Google Play handles download payments; DriveOS does not receive or store payment-card details.</p>
+<p>Online map, route, destination-search, and weather features necessarily send limited data to the selected service provider. These optional features can be avoided by not granting location access and by using offline features where available.</p>
+<h2>Permissions and optional access</h2>
+<ul>
+<li><strong>Approximate and precise location:</strong> used for GPS navigation and location-based weather after the user grants Android runtime permission.</li>
+<li><strong>Internet and network state:</strong> used for map tiles, routing, geocoding, weather, and connectivity status.</li>
+<li><strong>Foreground service and foreground-service location:</strong> used while active route tracking is running, with an Android foreground-service notification.</li>
+<li><strong>Microphone:</strong> optional; requested only when the user taps the voice-command button. While listening, audio is passed to the speech-recognition service installed on the device (on most devices Google), which may process it on its servers under its own privacy policy. DriveOS uses the recognized text only on the device to run the command and does not store or upload audio or transcripts.</li>
+<li><strong>Notifications:</strong> on Android 13 and later, requested when route guidance starts so the navigation foreground notification can be shown.</li>
+<li><strong>Notification listener:</strong> optional Android special access used to display media information and compatible external navigation notifications. DriveOS does not upload notification contents to a developer-operated server.</li>
+<li><strong>Bluetooth:</strong> optional, used only to connect to a vehicle's own ELM327 OBD-II adapter that the user selects in System menu → Modules, to show a dashboard (RPM, coolant temperature, battery voltage, fuel level, engine load, trouble codes) and drive a trip computer. The adapter's Bluetooth address and name are stored on the device to reconnect automatically; live readings are not persisted and are never sent off the device.</li>
+</ul>
+<p>DriveOS does not request Android background-location permission.</p>
+<h2>Data sent off the device</h2>
+<p>Depending on the enabled feature and configuration, the app may transmit:</p>
+<ul>
+<li>current, start, destination, and route coordinates to the configured OSRM-compatible routing service;</li>
+<li>a standard download request (IP address, user agent) to GitHub when the user downloads the optional offline navigation pack; after that, routing and address search for Ukraine run on the device;</li>
+<li>voice-command audio to the device's speech-recognition service while the user is giving a voice command;</li>
+<li>destination search text to the configured Nominatim-compatible geocoding service;</li>
+<li>the bounding box of the route or the area around the user, and the requested category (fuel, food, charging, rest stops), to public Overpass API servers (<code>overpass-api.de</code>, <code>overpass.private.coffee</code>, <code>overpass.kumi.systems</code>) when the user searches for places along the route; when the offline navigation pack is installed, this search runs on the device first;</li>
+<li>latitude and longitude to Open-Meteo for local weather;</li>
+<li>map tile coordinates and standard request metadata to the configured OpenStreetMap/OpenFreeMap-compatible tile service;</li>
+<li>map requests, device/request metadata, IP address, a Maps-specific pseudonymous identifier, SDK crash information, and map interaction events to Google when the optional Google Maps basemap is enabled.</li>
+</ul>
+<p>The default public services may include <code>router.project-osrm.org</code>, <code>nominatim.openstreetmap.org</code>, <code>api.open-meteo.com</code>, <code>tile.openstreetmap.org</code>, <code>tiles.openfreemap.org</code>, the Overpass API servers listed above, and Google Maps Platform. They process data under their own terms and privacy policies. A device owner may configure compatible self-hosted HTTPS routing, geocoding, and raster-tile endpoints in the app.</p>
+<p>DriveOS requires HTTPS for configurable service endpoints. No Internet transmission can be guaranteed risk-free, and availability and retention at third-party services are controlled by those providers.</p>
+<h2>Data stored on the device</h2>
+<p>DriveOS may store app preferences, assigned and hidden apps, plugin settings, local diagnostic logs, read-only platform-discovery snapshots, a bounded recent-destination list, saved home/work points, a short-lived bounded route cache, user-imported raster MBTiles, map tiles for a 10–20 km area around the last known position (offline map area, can be turned off or cleared in settings), the last trusted GPS position used for GPS-jamming protection, trip-computer totals (distance, time, speeds, last parking time), and a paired OBD-II adapter's Bluetooth address and name. A backup file is created only when the user explicitly exports one through the Android document picker.</p>
+<p>Normal DriveOS diagnostics are designed not to include GPS coordinates, Android ID, IMEI, device serial number, MAC addresses, or notification contents. Exported diagnostics and backups remain under the user's control and should be reviewed before sharing.</p>
+<h2>Retention and deletion</h2>
+<p>Local data remains until it expires under an app cache limit, is replaced, is cleared through Android settings, or the app is uninstalled. DriveOS does not maintain an online account or developer-operated server profile to delete. Third-party providers control their own retention practices.</p>
+<h2>Children</h2>
+<p>DriveOS is intended for adult users configuring compatible vehicle head units. It is not designed for children and does not knowingly collect children's personal information.</p>
+<h2>Driving safety</h2>
+<p>Configure the launcher, permissions, and destinations while parked. Drivers are responsible for obeying traffic laws and avoiding interaction with a device while driving.</p>
+<h2>Changes and contact</h2>
+<p>This policy may be updated when app features, SDKs, or legal requirements change. The effective date above will be revised. Privacy questions can be sent using the developer contact information displayed on the app's Google Play Store listing.</p>
+</body></html>
